@@ -4,6 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Championat
 Chatujme.cz
 Codolio
@@ -16,7 +17,9 @@ Hubski
 Instapaper
 Linktree
 Memrise
+Minecraft
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
