@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -11,10 +12,10 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerOne
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 Linktree
 Memrise
@@ -30,6 +31,8 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -43,5 +46,5 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+xHamster
